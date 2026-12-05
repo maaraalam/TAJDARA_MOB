@@ -1,1 +1,0 @@
-# TAJDARA_MOB
